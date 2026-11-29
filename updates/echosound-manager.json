@@ -4,7 +4,7 @@
   "notes": "Improved mixed-set sample mapping, unique KSF filenames, bank and Set List drag transfer, separate Source/Target folder history, and optimized save checks. macOS Universal for Intel and Apple Silicon.",
   "platforms": {
     "mac": {
-      "url": "https://github.com/janiskorg87/echo-pais/releases/download/echosound-v1.0.1-build3/EchoSound-Manager-1.0.1-mac-arm64.dmg",
+      "url": "https://github.com/janiskorg87/echo-pais/releases/download/echosound-v1.0.1-build3/EchoSound-Manager-1.0.1-mac-arm64.dmg?build=38",
       "size": 18732234,
       "sha256": "e20e389e3aa066fb34cf1279db5cd7d2714e35a709d283d99e6013709aad3872"
     },
