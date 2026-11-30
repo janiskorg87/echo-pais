@@ -1,17 +1,17 @@
 {
   "version": "1.0.1",
-  "build": 38,
-  "notes": "Improved mixed-set sample mapping, unique KSF filenames, bank and Set List drag transfer, separate Source/Target folder history, and optimized save checks. macOS Universal for Intel and Apple Silicon.",
+  "build": 39,
+  "notes": "EchoSound Manager for macOS and Windows. Improved mixed-set sample mapping, bank and Set List transfers, integrated Sampler Manager, 2-day demo and instrument add-on licensing. macOS Universal for Intel and Apple Silicon.",
   "platforms": {
     "mac": {
-      "url": "https://github.com/janiskorg87/echo-pais/releases/download/echosound-v1.0.1-build3/EchoSound-Manager-1.0.1-mac-arm64.dmg?build=38",
-      "size": 18732234,
-      "sha256": "e20e389e3aa066fb34cf1279db5cd7d2714e35a709d283d99e6013709aad3872"
+      "url": "https://github.com/janiskorg87/echo-pais/releases/download/echosound-v1.0.1-build39/EchoSound-Manager-1.0.1-build39-mac-universal.dmg",
+      "size": 18775698,
+      "sha256": "cf67fd8a36ef8446dcf92adf04c8c2b2e39f1005d96666d2e194c1583915733a"
     },
     "windows": {
-      "url": "https://github.com/janiskorg87/echo-pais/releases/download/echosound-v1.0.1-build3/EchoSound-Manager-1.0.1-win.exe",
-      "size": 32602100,
-      "sha256": "9f26544a5df40766c446c14f1bb9f0308105614197ad4191fd7c75da76df66c3"
+      "url": "https://github.com/janiskorg87/echo-pais/releases/download/echosound-v1.0.1-build39/EchoSound-Manager-1.0.1-build39-win-x64.exe",
+      "size": 32635272,
+      "sha256": "8c40eb55aed81155207862714e07ccec6eca84a5222fec125bed6c50cfca1c99"
     }
   }
 }
