@@ -4,12 +4,12 @@
   "notes": "EchoSound Manager for macOS and Windows. Improved mixed-set sample mapping, bank and Set List transfers, integrated Sampler Manager, 2-day demo and instrument add-on licensing. macOS Universal for Intel and Apple Silicon.",
   "platforms": {
     "mac": {
-      "url": "https://github.com/janiskorg87/echo-pais/releases/download/echosound-v1.0.1-build42/EchoSound-Manager-1.0.1-build42-mac-universal.dmg",
+      "url": "https://github.com/janiskorg87/echo-pais/releases/download/echosound-v1.0.1-build39/EchoSound-Manager-1.0.1-build42-mac-universal.dmg",
       "size": 18856766,
       "sha256": "31203d56b9d729d7f2021b176b015404bda648791ef239eb2cc03d55ef433f4c"
     },
     "windows": {
-      "url": "https://github.com/janiskorg87/echo-pais/releases/download/echosound-v1.0.1-build42/EchoSound-Manager-Build42-Setup-x64.exe",
+      "url": "https://github.com/janiskorg87/echo-pais/releases/download/echosound-v1.0.1-build39/EchoSound-Manager-Build42-Setup-x64.exe",
       "size": 32646454,
       "sha256": "a65456cc4df099311009706bfed43c371a86d5bf8c02af0763982dfbf6c51fa6"
     }
